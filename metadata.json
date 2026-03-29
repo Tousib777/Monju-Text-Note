@@ -1,0 +1,5 @@
+{
+  "name": "Monju Text Note",
+  "description": "A modern, minimalist note-taking app with glassmorphism design, categories, and local storage persistence.",
+  "requestFramePermissions": []
+}

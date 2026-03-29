@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-primary: #6366f1; /* indigo-500 */
+  --color-primary-hover: #4f46e5; /* indigo-600 */
+  --color-accent: #8b5cf6; /* violet-500 */
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 transition-colors duration-300;
+  }
+  
+  .dark body {
+    @apply bg-slate-950 text-slate-100;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/80 backdrop-blur-xl border border-white/20 shadow-2xl;
+  }
+  
+  .dark .glass {
+    @apply bg-slate-900/80 border-slate-800/50 shadow-2xl;
+  }
+  
+  .glass-card {
+    @apply bg-white/50 backdrop-blur-md border border-white/40 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-500;
+  }
+  
+  .dark .glass-card {
+    @apply bg-slate-800/50 border-slate-700/40 shadow-none hover:bg-slate-800/70;
+  }
+  
+  .gradient-text {
+    @apply bg-gradient-to-br from-indigo-600 via-violet-600 to-fuchsia-600 bg-clip-text text-transparent;
+  }
+  
+  .gradient-bg {
+    @apply bg-gradient-to-br from-indigo-600 via-violet-600 to-fuchsia-600;
+  }
+}
